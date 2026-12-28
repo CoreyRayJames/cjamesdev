@@ -1,0 +1,388 @@
+﻿body 
+{
+    width:100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color:#FFFFFF;
+}
+
+.pageheader 
+{
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    background-color: #000000;
+    z-index: 2;
+}
+
+.pageheadertable 
+{
+    width:100%;
+    background-color:#000000;
+    clear: both;
+}
+
+.pageheaderlayouttable {
+    width: 100%;    
+    clear: both;
+}
+
+.pageheadertableleftcell 
+{
+    width:24%;
+    text-align: left;
+    /*background-color:aqua;*/
+}
+
+.pageheadertablerightcell 
+{
+    width:76%;
+    text-align: right;
+    /*background-color:aquamarine;*/
+}
+
+.headerlabel 
+{
+    color: white;
+    font-family: Arial;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.headerlabel_a 
+{
+    color:#09F;
+    font-family: Arial;
+    font-size:30px;
+    font-weight: bold;
+}
+
+.headerlabel_b 
+{
+    color:#09F;
+    font-family: Arial;
+    font-size:20px;
+    font-weight: bold;
+}
+
+.headerlabel_c {
+    color:#09F;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.headerlabel2 
+{
+    color: white;
+    font-family: Arial;
+    font-size:large;
+    font-weight:normal;
+}
+
+.pagecontent {
+    width: 1366px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 110px;
+    margin-bottom: 50px;
+    z-index: 0;
+   /* background-color:blue;*/
+}
+
+.pagecontentmediatablecell1 
+{
+    text-align:left;
+    vertical-align:top;    
+    width:819px;
+    height:360px;   
+   /* background-color:aquamarine;*/
+}
+
+.pagecontentmediatablecell2 {
+    width: 546px;
+    height: 360px;
+    /*background-color:burlywood;*/
+}
+
+.pageheadernavigationtable 
+{
+    padding:10px;
+}
+
+a:link.pagelink, a:visited.pagelink 
+{ 
+    font-family: Arial;
+    font-size:medium;
+    font-weight: bold;
+    color:#FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover.pagelink, a:active.pagelink {
+    font-family: Arial;
+    font-size: medium;
+    font-weight: bold;
+    color:#09F;
+    text-decoration:none;
+}
+
+.pagefooter {
+    position: fixed;
+    bottom:0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 2;    
+}
+
+.pagefooterlayouttable 
+{
+    width:100%;
+    border-collapse: collapse;
+}
+
+
+.pagefooterlayouttableleft 
+{
+    width: 50%;    
+}
+
+.pagefooterlayouttableright 
+{
+    width: 50%;    
+}
+
+.footerlabel 
+{
+    font-family: Arial;
+    font-size:small;
+    color: #666666;
+    padding:0px;
+}
+
+
+
+.typing 
+{
+    font-family: Arial;
+    color:#09F;
+    width:29ch;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right:20px solid #09F;
+    animation: typing 3s steps(29) forwards, cursor 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 37ch;
+    }
+}
+
+@keyframes cursor {
+    50% {
+        border-color:#FFF;
+    }
+}
+
+.animated-text {
+    font-family:Arial;
+    font-size:28px;
+    color:#000000;
+    margin-bottom:0;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.secondaryheading {
+    font-family: Arial;
+    font-size:20px;
+    color: #000000;
+}
+
+.presentationwrapper{
+    
+}
+
+.featuredserviceslayouttable{
+   /* background-color:aqua;*/
+   
+}
+
+
+.indemanservicesheader {
+    font-family: Arial;
+    font-size:24px;
+    color:#09F;
+}
+
+.plist1 {
+    font-family: Arial;
+    color: #FFFFFF;
+    display: block;
+    border-radius: 15px;
+    background-color: #09F;
+    list-style: none;
+    padding: 10px;
+    animation: fadeIn 2s ease-in-out;
+    animation-delay: 1s;
+    animation-fill-mode: both;
+}
+
+@keyframes plist1 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plist2 {
+    font-family: Arial;
+    color: #FFFFFF;
+    display: block;
+    border-radius: 15px;
+    background-color: #09F;
+    list-style: none;
+    padding: 10px;
+    animation: fadeIn 3s ease-in-out;
+    animation-delay: 2s;
+    animation-fill-mode: both;
+}
+
+@keyframes plist2 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plist3 {
+    font-family: Arial;
+    color: #FFFFFF;
+    display: block;
+    border-radius: 15px;
+    background-color: #09F;
+    list-style: none;
+    padding: 10px;
+    animation: fadeIn 4s ease-in-out;
+    animation-delay: 3s;
+    animation-fill-mode: both;
+}
+
+@keyframes plist3 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plist4 {
+    font-family: Arial;
+    color: #FFFFFF;
+    display: block;
+    border-radius: 15px;
+    background-color: #09F;
+    list-style: none;
+    padding: 10px;
+    animation: fadeIn 5s ease-in-out;
+    animation-delay: 4s;
+    animation-fill-mode: both;
+}
+
+@keyframes plist4 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plist5 {
+    font-family: Arial;
+    color: #FFFFFF;
+    display: block;
+    border-radius: 15px;
+    background-color: #09F;
+    list-style: none;
+    padding: 10px;
+    animation: fadeIn 6s ease-in-out;
+    animation-delay: 5s;
+    animation-fill-mode: both;
+}
+
+@keyframes plist4 {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.checkmark {
+    font-family: Arial;
+    color: #111184;
+   font-size:20px;
+}
+
+.servicedescriptionlabel {
+    font-family: Arial;
+    font-size:32px;
+    font-weight:800;
+    color:#151B54;
+    display: block;
+    text-align: center;
+}
+
+.businessgoalstable{
+}
+
+/*____________________________________________________________________________________________________________________________________________________________*/
+
+
+
