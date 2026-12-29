@@ -99,13 +99,13 @@
 {
     text-align:left;
     vertical-align:top;    
-    width:819px;
+    width:920px;
     height:360px;   
    /* background-color:aquamarine;*/
 }
 
 .pagecontentmediatablecell2 {
-    width: 546px;
+    width: 445px;
     height: 360px;
     /*background-color:burlywood;*/
 }
@@ -173,7 +173,7 @@ a:hover.pagelink, a:active.pagelink {
 {
     font-family: Arial;
     color:#09F;
-    width:29ch;
+    width:48ch;
     white-space:nowrap;
     overflow:hidden;
     border-right:20px solid #09F;
@@ -186,7 +186,7 @@ a:hover.pagelink, a:active.pagelink {
     }
 
     to {
-        width: 37ch;
+        width: 48ch;
     }
 }
 
@@ -383,6 +383,8 @@ a:hover.pagelink, a:active.pagelink {
 }
 
 /*____________________________________________________________________________________________________________________________________________________________*/
+
+
 
 
 
